@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html>	
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport"
+	content="width=device-width, initial-scale=1.0">
+	<title>Landing Page</title>
+	<link rel="stylesheet" type="text/css" href="style.css">
+
+</head>
+<body>
+
+	<!-- NAVBAR -->
+	<nav class="navbar">
+		<h2 class="logo">
+			<img src="image/mylogo1.png">
+		</h2>
+
+		<ul class="menu">
+			<li><a href="#">Home</a></li>
+			<li><a href="#">Product</a></li>
+			<li><a href="#">About</a></li>
+			<li><a href="#">Contact</a></li>
+		</ul>
+		<div class="hamburger">
+			<span></span>
+			<span></span>
+			<span></span>
+			
+		</div>
+
+		<div class="cart">
+			🛒
+			<span class="cart-count">
+				0
+			</span>
+		</div>
+
+		<button class="theme-toggle">
+			🌙
+		</button>
+	</nav>
+
+
+	<!-- HERO SECTION -->
+	<section class="hero">
+		
+		<div class="hero-text">
+			<h1>Tas Modern untuk Style Kamu</h1>
+
+			<p>
+				Koleksi tas premium dengan design modern
+			    dan berkualitas terbaik
+			</p>
+
+			<button class="btn">
+				Belanja Sekarang 
+			</button>
+		</div>
+		<div class="hero-image">
+			<img src="image/img1.png" alt="">
+		</div>
+
+	</section>
+
+	<!-- SLIDER -->
+	<section class="slider-section">
+		
+		<h2 class="section-title">
+			Featured Product
+		</h2>
+
+		<div class="slider">
+
+			<button class="prev">
+				<
+			</button>
+
+			<img src="image/img.png" alt="" class="slider-image">
+
+			<button class="next">
+				>
+			</button>
+			
+		</div>
+
+	</section>
+
+	
+
+	<!-- PRODUCT SECTION -->
+	<section class="products">
+		<div class="title-wrapper">
+		<h2 class="section-title">
+			Product Kami
+		</h2>
+
+			<div class="search-box">
+			<input type="text" id="searchInput" placeholder="Cari Product...">
+
+			</div>
+			<div class="sort-box">
+				<select id="sortProduct">
+					<option value="default">Urutkan Product</option>
+					<option value="low">Harga Termurah</option>
+					<option value="hight">Harga Termahal</option>
+				</select>
+			</div>
+		</div>
+
+<!-- Tambahkan tombol filter
+
+Taruh di atas .product-container -->
+
+		<div class="filter-buttons">
+
+			<button class="filter-btn active" data-filter="all">
+				Semua
+			</button>
+			<button class="filter-btn" data-filter="premium">
+				Premium
+			</button>
+			<button class="filter-btn" data-filter="elegant">
+				Elegant
+			</button>
+			<button class="filter-btn" data-filter="fashion">
+				Fashion
+			</button>
+			
+		</div>
+		<div class="loading">
+				Memuat Product...
+		</div>
+			
+		<div class="product-container">
+			
+			
+
+		</div>
+		<!-- 📄 Pagination (Halaman Produk) -->
+		<div class="pagination">
+			<button id="prevPage">
+				Prev
+			</button>
+			<span class="page-number">
+				1
+			</span>
+			<button id="nextPage">
+				Next
+			</button>
+		</div>
+
+	</section>
+
+	<!-- ABOUT SECTION -->
+	<section class="about">
+		<div class="about-image">
+			<img src="image/img.png" alt="">
+		</div>
+
+		<div class="about-text">
+			<h2>Tentang Kami</h2>
+			<p>
+				Kami menyediakan koleksi Tas Premium
+				dengan design modern dan kualitas terbaik
+				untuk menunjang style fashion kamu.
+			</p>
+			<p>
+				Setiap product dipilih dengan kualitas
+				terbaik agar nyaman digunakan dan tetap
+				elegan dalam berbagai aktivitas.
+			</p>
+
+			<button class="btn">
+				Pelajari Lebih Lanjut
+			</button>
+			
+		</div>
+		
+	</section>
+
+	<!-- FAQ SECTION -->
+
+	<section class="faq">
+		<h2 class="section-title">
+			FAQ
+		</h2>
+
+		<div class="faq-container">
+
+			<!-- ITEM 1 -->
+			<div class="faq-item">
+				<div class="faq-question">
+					<span>
+					Apakah Tas Original..?
+					</span>
+					<span class="faq-icon">
+						+
+					</span>
+				</div>
+
+				<div class="faq-answer">
+					<span>
+					Ya, Semua mengggunakan kualitas premium terbaik.
+					</span>
+				</div>
+
+			</div>
+
+			<!-- ITEM 2 -->
+			<div class="faq-item">
+				<div class="faq-question">
+					<span>
+					Apakah bisa COD..?
+					</span>
+					<span class="faq-icon">
+						+
+					</span>
+				</div>
+
+				<div class="faq-answer">
+					<span>
+					Ya, Tersedia metode pembayaran COD untuk area tertentu.
+					</span>
+				</div>
+				
+			</div>
+
+			<!-- ITEM 3 -->
+			<div class="faq-item">
+				<div class="faq-question">
+					<span>
+					Berapa lama pengiriman..?
+					</span>
+					<span class="faq-icon">
+						+
+					</span>
+				</div>
+
+				<div class="faq-answer">
+					<span>
+					Pengiriman sekitar 2-5 hari tergantung lokasi.
+					</span>
+				</div>
+			</div>
+
+		</div>
+		
+	</section>
+
+	<!-- TESTIMONIAL -->
+	<section class="testimonial">
+		<h2 class="section-title">
+			TESTIMONIAL
+		</h2>
+
+		<div class="testimonial-container">
+			<div class="testimonial-card">
+				<img src="image/user1.png" class="testimonial-img">
+
+				<h3>
+					Andi Saputra
+				</h3>
+				<p class="testimonial-text">
+					Tasnya sangat premium dan nyaman dipakai.
+				</p>
+			</div>
+
+		</div>
+		
+	</section>
+
+	<!-- 💬 Review Komentar Pengguna -->
+	<section class="review-section">
+
+		<h2 class="section-title">
+			Review Product
+		</h2>
+
+		<form class="review-form">
+			<input type="text" class="review-name" placeholder="Nama" required>
+			<textarea class="review-text" placeholder="Tulis Review..." required></textarea>
+			<button class="btn" type="submit">
+				Kirim Review
+			</button>
+		</form>
+
+		<div class="review-container">
+			
+		</div>
+		
+	</section>
+
+
+	<!-- FOOTER -->
+
+	<footer class="footer">
+
+		<h2>My Store</h2>	
+
+		<div class="socials">
+
+			<a href="#">Instagram </a>
+			<a href="#">Tiktok </a>
+			<a href="#">Whatsapp </a>
+
+		</div>
+
+		<p>
+			@2026 My Store. All Right Reserved.
+		</p>
+	</footer>
+
+	<!-- MODAL -->
+	<div class="modal">
+		<div class="modal-content">
+			<span class="close-btn">
+				x
+			</span>
+			<img src="" class="modal-image">
+
+			<h2 class="modal-title"></h2>
+			<p class="modal-desc">
+				<!-- Tas Premium dengan kualitas terbaik. -->
+			</p>
+
+			<button class="btn">
+				Check Out
+			</button>
+		</div>
+	</div>
+
+	<!-- Keranjang -->
+	<div class="cart-panel">
+		<h2>Keranjang</h2>
+		<div class="cart-items">
+			
+		</div>
+		<h3>
+			Total :
+			Rp.<span class="total-price">0</span>
+		</h3>
+
+		<button class="btn checkout-btn">
+			Checkout
+		</button>
+	</div>
+
+	<!-- Checkout Notification (Toast) -->
+	<div class="toast">
+		Product Ditambahkan..
+	</div>
+
+	<!-- Tambah tombol checkout -->
+	<div class="checkout-modal">
+		<div class="checkout-content">
+			<h2>Checkout</h2>
+			<form class="checkout-form">
+				<input type="text" placeholder="Nama" required>
+				<input type="text" placeholder="Alamat" required>
+				<input type="number" placeholder="HP" required>
+				<select required>
+					<option>Transfer Bank</option>
+					<option>COD</option>
+					<option>E-WALET</option>
+				</select>
+				<button class="btn" type="submit">Pesan Sekarang</button>
+			</form>
+		</div>
+		
+	</div>
+
+<script type="text/javascript" src="script.js"></script>
+</body>
+</html>
